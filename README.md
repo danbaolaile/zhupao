@@ -10,8 +10,11 @@
 
 ### 视频介绍
 
-- [无声版 MP4](./zhupao-demo.mp4)（适合社交媒体静音自动播放）
-- [氛围音版 MP4](./zhupao-demo-audio.mp4)（适合 B 站 / 官网）
+- [无声横屏 MP4](./zhupao-demo.mp4)（16:9，适合社交媒体静音自动播放）
+- [氛围音横屏 MP4](./zhupao-demo-audio.mp4)（16:9，适合 B 站 / 官网）
+- [中文配音横屏 MP4](./zhupao-demo-voice.mp4)（16:9，edge-tts 云希男声）
+- [竖屏 MP4](./zhupao-demo-vertical.mp4)（9:16，适合抖音 / 视频号）
+- [竖屏配音 MP4](./zhupao-demo-vertical-voice.mp4)（9:16 + 中文口播）
 - [模型选型、提示词与分镜脚本](./VIDEO_PROMPTS.md)
 
 ## 特性
