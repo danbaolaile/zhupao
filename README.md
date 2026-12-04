@@ -8,6 +8,12 @@
 
 ![助跑 ZHUPAO 界面](./screenshot.png)
 
+### 视频介绍
+
+- [无声版 MP4](./zhupao-demo.mp4)（适合社交媒体静音自动播放）
+- [氛围音版 MP4](./zhupao-demo-audio.mp4)（适合 B 站 / 官网）
+- [模型选型、提示词与分镜脚本](./VIDEO_PROMPTS.md)
+
 ## 特性
 
 | 能力 | 说明 |
