@@ -1,0 +1,20 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+
+# 本地验证产物（不随仓库发布）
+sample_*.fit
+sample_*.zip
+sample_*.tcx
+sample_*.gpx
+
+# 临时文件与本地预览
+_*.js
+_*.html
+_edge*/
+_preview*.png
+*.tmp
+
+# CloudStudio 部署副本（由脚本生成）
+deploy/

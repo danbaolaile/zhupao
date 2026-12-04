@@ -1,0 +1,25 @@
+{
+  "name": "zhupao",
+  "version": "1.0.0",
+  "private": true,
+  "description": "助跑 ZHUPAO：操场环形轨迹 FIT 批量生成器，支持标准 400m / 圆形 / 椭圆，批量导出 FIT + TCX + GPX。",
+  "keywords": ["fit", "tcx", "gpx", "garmin", "running-track", "pwa", "keep"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danbaolaile/zhupao.git"
+  },
+  "homepage": "https://danbaolaile.github.io/zhupao/",
+  "scripts": {
+    "verify": "node verify.cjs",
+    "smoke": "node smoke.cjs",
+    "serve": "npx --yes serve . -l 4173",
+    "start": "npx --yes serve . -l 4173"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
